@@ -1,6 +1,7 @@
 import random 
 import time
-import keyboard
+import keyboard 
+# does not work in codespaces online, but works on local machine
 from game import play_game 
 
 def menu(): 
