@@ -1,5 +1,6 @@
 import random 
 import time
+import keyboard
 
 from game import play_game 
 
