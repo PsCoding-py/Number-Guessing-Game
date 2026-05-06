@@ -1,5 +1,6 @@
 import random  
-import time 
+import time  
+import keyboard
 def play_game(): 
     print("Welcome to the Number Guessing Game!") 
     print("Guess a number between 1 and 100. You have 10 attempts to guess the correct number.") 
@@ -7,8 +8,6 @@ def play_game():
     attempts = 0
     while True: 
         try:  
-            if attempts == 10: 
-                print('You lose!')
             user_guess = int(input("Enter your guess: ")) 
             attempts += 1  
             if user_guess < 1 or user_guess > 100: 
@@ -20,6 +19,7 @@ def play_game():
                 print("Too high! Try again.") 
             else: 
                 print(f"Congratulations! You've guessed the number {number_to_guess} in {attempts} attempts!") 
-                break
+                return
         except ValueError: 
-            print("Invalid input. Please enter a number.") 
+            print("Invalid input. Please enter a number.")
+    print("You lose! The number was", number_to_guess) 
